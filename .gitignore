@@ -1,0 +1,12 @@
+# frontend
+node_modules
+.next
+out
+.env*
+
+# backend
+venv
+__pycache__
+
+# misc
+.DS_Store
