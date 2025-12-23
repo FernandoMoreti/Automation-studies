@@ -8,7 +8,7 @@ export default function Moreti() {
 			</h1>
 			<div className="w-full h-full flex flex-wrap gap-10 items-center justify-center">
 				<LinkCard
-					endpoint="/Facta"
+					endpoint="Moreti/Facta"
 					title="Facta"
 					text="Automação na extração de relatorios"
 					classname="group cursor-pointer w-72 h-48 rounded-3xl bg-linear-to-br from-zinc-800 to-zinc-900 border border-white/10 flex flex-col items-center justify-center transition-all duration-500 hover:scale-105 hover:border-white/30 hover:shadow-[0_0_40px_rgba(255,255,255,0.15)]"
