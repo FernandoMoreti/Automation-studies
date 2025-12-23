@@ -1,11 +1,8 @@
-import os
 from playwright.async_api import async_playwright
 
 
 async def extrair_facta():
     try:
-        os.makedirs("downloads/dados", exist_ok=True)
-
         async with async_playwright() as p:
             browser = await p.chromium.launch(headless=True)
             page = await browser.new_page()

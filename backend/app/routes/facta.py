@@ -1,11 +1,10 @@
-from fastapi import APIRouter, BackgroundTasks
+from fastapi import APIRouter
 from app.services.facta_service import extrair_facta
 
 router = APIRouter(
     prefix="/automation",
     tags=["Automation"]
 )
-
 
 @router.get("/facta")
 def try_conection():
